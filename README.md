@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="public/banner.svg" alt="Google Antigravity Angular Clone" width="100%" />
+  <img src="public/banner.svg" alt="Google Antigravity Angular Clone Test" width="100%" />
 </div>
 
 <br />
