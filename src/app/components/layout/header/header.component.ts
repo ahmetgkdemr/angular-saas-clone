@@ -1,5 +1,6 @@
 import { Component, HostListener, ElementRef } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { RouterLink } from '@angular/router';
 
 interface DropdownItem {
   iconSvg: string;
@@ -31,14 +32,14 @@ interface NavItem {
 @Component({
   selector: 'app-header',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, RouterLink],
   template: `
     <header
       class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 h-[60px]"
       style="background-color: rgba(255,255,255,0.95); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(0,0,0,0.06);"
     >
       <!-- Logo -->
-      <a href="#" class="flex items-center gap-2 select-none" style="text-decoration: none">
+      <a routerLink="/" class="flex items-center gap-2 select-none" style="text-decoration: none">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
           <path d="M12 2L4 20h4l1.5-4h5l1.5 4h4L12 2z" fill="url(#nav-a)" />
           <defs>
@@ -77,7 +78,7 @@ interface NavItem {
 
           <a
             *ngIf="!item.dropdown"
-            [href]="item.href"
+            [routerLink]="item.href"
             (mouseenter)="hoveredItem = item.label"
             (mouseleave)="hoveredItem = null"
             class="flex items-center gap-1 px-3 py-2 rounded-full transition-colors"
@@ -115,18 +116,13 @@ interface NavItem {
         </div>
       </nav>
 
-      <!-- Download CTA -->
+      <!-- Get Started CTA -->
       <a
-        href="#"
+        routerLink="/pricing"
         class="hidden md:flex items-center gap-2 rounded-full transition-opacity hover:opacity-90 active:scale-95"
         style="background-color: #1a1a1a; color: #fff; font-family: 'Google Sans Flex', sans-serif; font-size: 14px; font-weight: 500; padding: 8px 18px; text-decoration: none;"
       >
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-          <polyline points="7 10 12 15 17 10"/>
-          <line x1="12" y1="15" x2="12" y2="3"/>
-        </svg>
-        Download
+        Get Started
       </a>
     </header>
   `,
@@ -136,11 +132,13 @@ export class HeaderComponent {
   hoveredItem: string | null = null;
 
   navItems: NavItem[] = [
-    { label: 'Product', href: '#features' },
+    { label: 'Product', href: '/' },
     { label: 'Use Cases', dropdown: true },
-    { label: 'Pricing', href: '#pricing' },
-    { label: 'Blog', href: '#blog' },
+    { label: 'Pricing', href: '/pricing' },
+    { label: 'Blog', href: '/blog' },
     { label: 'Resources', dropdown: true },
+    { label: 'About', href: '/about' },
+    { label: 'Contact', href: '/contact' },
   ];
 
   constructor(private el: ElementRef) {}
