@@ -13,7 +13,7 @@
 
 A pixel-accurate **Angular 17** conversion of the Google Antigravity IDE landing page — originally built in Next.js. Preserves every animation, particle effect, design token, and interaction from the original.
 
-[View Demo](#) · [Original Next.js version](../antigravity-clone/) · [Report Bug](https://github.com/ahmetgkdemr/antigravity-clone-angular/issues)
+[View Demo](#) · [Original Next.js version](../antigravity-clone/) · [Report Bug](https://github.com/ahmetgkdemr/angular-saas-clone/issues)
 
 </div>
 
@@ -54,8 +54,8 @@ This project is a full conversion of a Next.js + React landing page into **Angul
 ### Installation
 
 ```bash
-git clone https://github.com/ahmetgkdemr/antigravity-clone-angular.git
-cd antigravity-clone-angular
+git clone https://github.com/ahmetgkdemr/angular-saas-clone.git
+cd angular-saas-clone
 npm install
 ```
 
@@ -70,7 +70,7 @@ npm start
 
 ```bash
 npm run build
-# Output: dist/antigravity-clone-angular/
+# Output: dist/angular-saas-clone/
 ```
 
 ## Project Structure
