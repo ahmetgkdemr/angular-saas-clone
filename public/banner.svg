@@ -1,0 +1,109 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1280" height="640" fill="#0f0f0f"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.04">
+    <line x1="0" y1="80" x2="1280" y2="80" stroke="white" stroke-width="1"/>
+    <line x1="0" y1="160" x2="1280" y2="160" stroke="white" stroke-width="1"/>
+    <line x1="0" y1="240" x2="1280" y2="240" stroke="white" stroke-width="1"/>
+    <line x1="0" y1="320" x2="1280" y2="320" stroke="white" stroke-width="1"/>
+    <line x1="0" y1="400" x2="1280" y2="400" stroke="white" stroke-width="1"/>
+    <line x1="0" y1="480" x2="1280" y2="480" stroke="white" stroke-width="1"/>
+    <line x1="0" y1="560" x2="1280" y2="560" stroke="white" stroke-width="1"/>
+    <line x1="160" y1="0" x2="160" y2="640" stroke="white" stroke-width="1"/>
+    <line x1="320" y1="0" x2="320" y2="640" stroke="white" stroke-width="1"/>
+    <line x1="480" y1="0" x2="480" y2="640" stroke="white" stroke-width="1"/>
+    <line x1="640" y1="0" x2="640" y2="640" stroke="white" stroke-width="1"/>
+    <line x1="800" y1="0" x2="800" y2="640" stroke="white" stroke-width="1"/>
+    <line x1="960" y1="0" x2="960" y2="640" stroke="white" stroke-width="1"/>
+    <line x1="1120" y1="0" x2="1120" y2="640" stroke="white" stroke-width="1"/>
+  </g>
+
+  <!-- Floating particles (decorative) -->
+  <circle cx="120" cy="140" r="3" fill="#4285f4" opacity="0.7"/>
+  <rect x="200" y="200" width="4" height="12" rx="2" fill="#ea4335" opacity="0.6" transform="rotate(30 202 206)"/>
+  <circle cx="1100" cy="180" r="4" fill="#34a853" opacity="0.6"/>
+  <rect x="1000" y="100" width="4" height="14" rx="2" fill="#fbbc04" opacity="0.5" transform="rotate(-20 1002 107)"/>
+  <circle cx="300" cy="500" r="3" fill="#7b61ff" opacity="0.6"/>
+  <rect x="950" y="450" width="3" height="10" rx="1.5" fill="#4285f4" opacity="0.5" transform="rotate(15 951.5 455)"/>
+  <circle cx="80" cy="400" r="2.5" fill="#ea4335" opacity="0.5"/>
+  <circle cx="1200" cy="350" r="3.5" fill="#fbbc04" opacity="0.6"/>
+  <rect x="400" y="520" width="3" height="11" rx="1.5" fill="#34a853" opacity="0.4" transform="rotate(-10 401.5 525.5)"/>
+  <circle cx="850" cy="540" r="2.5" fill="#7b61ff" opacity="0.5"/>
+  <rect x="1150" y="500" width="4" height="13" rx="2" fill="#4285f4" opacity="0.4" transform="rotate(25 1152 506.5)"/>
+
+  <!-- Glow behind logo -->
+  <ellipse cx="640" cy="290" rx="180" ry="100" fill="#4285f4" opacity="0.04"/>
+
+  <!-- Angular "A" logo -->
+  <g transform="translate(588, 190)">
+    <polygon points="52,0 0,94 14,94 21,78 83,78 90,94 104,94" fill="url(#angularGrad)" opacity="0.95"/>
+    <polygon points="52,22 28,74 76,74" fill="#0f0f0f" opacity="0.85"/>
+  </g>
+
+  <!-- Google "A" gradient icon (small, to the right of Angular logo) -->
+  <g transform="translate(710, 208)" opacity="0.8">
+    <path d="M18 0L0 40h8l3-8h10l3 8h8L18 0z" fill="url(#googleGrad)"/>
+  </g>
+
+  <!-- Main title -->
+  <text x="640" y="380" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="52" font-weight="300" letter-spacing="-1" fill="white">
+    Google Antigravity
+  </text>
+
+  <!-- Subtitle -->
+  <text x="640" y="428" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="300" letter-spacing="0.5" fill="rgba(255,255,255,0.45)">
+    Angular Clone
+  </text>
+
+  <!-- Divider -->
+  <line x1="540" y1="454" x2="740" y2="454" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+
+  <!-- Tech badges row -->
+  <!-- Angular badge -->
+  <g transform="translate(370, 474)">
+    <rect width="120" height="34" rx="17" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+    <circle cx="20" cy="17" r="8" fill="#c3002f" opacity="0.9"/>
+    <text x="36" y="22" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="rgba(255,255,255,0.85)">Angular 17</text>
+  </g>
+
+  <!-- TypeScript badge -->
+  <g transform="translate(506, 474)">
+    <rect width="122" height="34" rx="17" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+    <rect x="10" y="9" width="16" height="16" rx="3" fill="#3178c6"/>
+    <text x="36" y="22" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="rgba(255,255,255,0.85)" x="33">TypeScript</text>
+  </g>
+  <text x="543" y="496" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="rgba(255,255,255,0.85)">TypeScript</text>
+
+  <!-- Tailwind badge -->
+  <g transform="translate(644, 474)">
+    <rect width="122" height="34" rx="17" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+    <text x="61" y="22" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="rgba(255,255,255,0.85)">Tailwind CSS</text>
+  </g>
+
+  <!-- Standalone badge -->
+  <g transform="translate(782, 474)">
+    <rect width="128" height="34" rx="17" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+    <text x="64" y="22" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="rgba(255,255,255,0.85)">Standalone</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="640" y="590" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="rgba(255,255,255,0.2)" letter-spacing="3">
+    github.com/ahmetgkdemr
+  </text>
+
+  <!-- Gradients -->
+  <defs>
+    <linearGradient id="angularGrad" x1="0" y1="0" x2="104" y2="94" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#dd0031"/>
+      <stop offset="100%" stop-color="#c3002f"/>
+    </linearGradient>
+    <linearGradient id="googleGrad" x1="0" y1="0" x2="36" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4285f4"/>
+      <stop offset="33%" stop-color="#ea4335"/>
+      <stop offset="66%" stop-color="#fbbc04"/>
+      <stop offset="100%" stop-color="#34a853"/>
+    </linearGradient>
+  </defs>
+</svg>
